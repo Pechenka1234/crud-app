@@ -1,0 +1,4 @@
+server:
+  port: 8081
+app:
+  name: "Book CRUD App (DEV - Тільки читання)"
